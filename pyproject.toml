@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-ledger"
+name = "iflow-mcp_minhyeoky_ledger"
 version = "0.1.0"
 description = "A Model Context Protocol server providing tools to execute Ledger, a powerful command-line accounting system, commands."
 readme = "README.md"
@@ -11,6 +11,9 @@ dependencies = [
 ]
 license = "MIT"
 keywords = ["mcp", "ledger"]
+
+[project.scripts]
+mcp-ledger = "main:mcp"
 
 [dependency-groups]
 dev = [

@@ -1,0 +1,11 @@
+2024/01/01 * Opening Balance
+    Assets:Checking        $1000.00
+    Equity:Opening Balance
+
+2024/01/15 * Grocery Shopping
+    Expenses:Groceries      $50.00
+    Assets:Checking
+
+2024/01/20 * Salary
+    Assets:Checking        $3000.00
+    Income:Salary
